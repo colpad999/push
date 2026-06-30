@@ -1,15 +1,15 @@
 const fs = require("fs");
 
 // ==================== SETTING INFORMASI BOT ====================
-global.linkOwner = "https://wa.me/6285189915001"
-global.owner = "6285189915001"  // NOMOR OWNER (WAJIB DIISI)
-global.ownerName = "Lexzy WhatsApp"
-global.namaOwner = "Lexzy"      // Untuk stiker
+global.linkOwner = "https://wa.me/6285194593615"
+global.owner = "6285126541090"  // NOMOR OWNER (WAJIB DIISI)
+global.ownerName = "Colpad WhatsApp"
+global.namaOwner = "Colpad"      // Untuk stiker
 global.versionBot = "1.0.0"
 global.prefix = "."
-global.botName = "Lexzy"
-global.botname2 = "Lexzy-MD"    // Nama bot versi 2
-global.pairingNumber = "6285189915001"  // GANTI DENGAN NOMOR WHATSAPP ANDA
+global.botName = "Yalena"
+global.botname2 = "Colpad-MD"    // Nama bot versi 2
+global.pairingNumber = "6285126541090"  // GANTI DENGAN NOMOR WHATSAPP ANDA
 global.thumbnail = "https://b.top4top.io/p_3279htla70.jpg"
 
 // ==================== NEWSLETTER ====================
@@ -17,8 +17,8 @@ global.thumbnail = "https://b.top4top.io/p_3279htla70.jpg"
 // 1. Buka newsletter yang ingin diikuti
 // 2. Klik info/deskripsi
 // 3. Lihat di URL atau gunakan .getid [link_newsletter]
-global.idNewsletter = "120363422571077531@newsletter"  // ID Newsletter
-global.namaNewsletter = "Lexzy Information"             // Nama Newsletter
+global.idNewsletter = "120363380765405182@newsletter"  // ID Newsletter
+global.namaNewsletter = "Colpad Information"             // Nama Newsletter
 global.linkNewsletter = "https://whatsapp.com/channel/0029VbB2wFrI1rcovTbVQw16"  // Link Newsletter
 
 // ==================== CHANNEL WHATSAPP (CH) ====================
@@ -26,10 +26,10 @@ global.linkNewsletter = "https://whatsapp.com/channel/0029VbB2wFrI1rcovTbVQw16" 
 // 1. Buka channel WhatsApp yang ingin diikuti
 // 2. Klik info channel
 // 3. ID biasanya format: 120363xxxxx@newsletter
-global.idChannel = "120363422571077531@newsletter"      // ID Channel (sama dengan newsletter)
-global.namaChannel = "Lexzy Channel"                    // Nama Channel
-global.linkChannel = "https://whatsapp.com/channel/0029VbB2wFrI1rcovTbVQw16"  // Link Channel
-global.linkSaluran = "https://whatsapp.com/channel/0029VbB2wFrI1rcovTbVQw16"  // Link alternatif
+global.idChannel = "120363380765405182@newsletter"      // ID Channel (sama dengan newsletter)
+global.namaChannel = "Colpad"                    // Nama Channel
+global.linkChannel = "https://whatsapp.com/channel/"  // Link Channel
+global.linkSaluran = "https://whatsapp.com/channel/"  // Link alternatif
 
 // ==================== MODE BOT ====================
 global.selfMode = false  // false = Public (semua bisa pakai), true = Self (hanya owner)
