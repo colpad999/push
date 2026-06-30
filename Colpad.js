@@ -1,4 +1,4 @@
-require("./config.js");
+require("./setting.js");
 const crypto = require('crypto');
 const chalk = require("chalk");
 const fs = require("fs");
