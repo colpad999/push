@@ -1,0 +1,20 @@
+{
+  "welcome": true,
+  "antilink": [],
+  "autopromosi": {
+    "status": false,
+    "text": "",
+    "image": ""
+  },
+  "grouponly": false,
+  "pconly": false,
+  "list": {},
+  "settings": {
+    "bljpm": []
+  },
+  "stock": {
+    "script": {}
+  },
+  "transactions": [],
+  "users": {}
+}
