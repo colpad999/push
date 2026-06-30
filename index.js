@@ -122,7 +122,7 @@ async function StartBot() {
     let phoneNumber = global.pairingNumber;
     if (!phoneNumber || phoneNumber === "isi_no_lu_628XXXX") {
       console.log(chalk.red("❌ Nomor tidak valid! Masukkan nomor WhatsApp Anda:"));
-      phoneNumber = await question(chalk.cyan("📱 Masukkan nomor (contoh: 6281234567890): "));
+      phoneNumber = await question(chalk.cyan("📱 Masukkan nomor (contoh: 6285194593615): "));
       rl.close();
     }
     
@@ -158,9 +158,9 @@ async function StartBot() {
     if (global.selfMode && !m.isOwner && !["owner", "ping", "menu"].includes(m.command)) return;
     
     try {
-      await require("./Lexzy.js")(sock, m);
+      await require("./Colpad.js")(sock, m);
     } catch (err) {
-      console.error(chalk.red("❌ Error in Lexzy.js:"), err);
+      console.error(chalk.red("❌ Error in Colpad.js:"), err);
       await m.reply("⚠️ Terjadi kesalahan saat memproses perintah.");
     }
   });
@@ -191,7 +191,7 @@ async function StartBot() {
     
     if (connection === "open") {
       console.log(chalk.green("✅ Bot online!"));
-      console.log(chalk.cyan(`📱 Bot Name: ${global.botName || "Lexzy"}`));
+      console.log(chalk.cyan(`📱 Bot Name: ${global.botName || "Yalena"}`));
       console.log(chalk.cyan(`👤 Owner: ${global.ownerName || global.owner || "-"}`));
       console.log(chalk.cyan(`🔄 Mode: ${global.selfMode ? "Self" : "Public"}`));
       
@@ -228,7 +228,7 @@ async function StartBot() {
       
       // Trigger welcome/leave jika ada
       if (global.db.welcome) {
-        const welcomeModule = require("./Lexzy.js");
+        const welcomeModule = require("./Colpad.js");
         if (welcomeModule.welcome) {
           for (const participant of participants) {
             await welcomeModule.welcome(sock, { chat: id, participants: [participant] }, action);
